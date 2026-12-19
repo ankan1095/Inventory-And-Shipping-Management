@@ -1,36 +1,95 @@
-﻿# 📦 Inventory & Shipping Management System (ISMS Desktop)
+<div align="center">
 
-A lightweight, offline-first desktop application built in **Python** as a college mini-project to manage product catalogs, stock inventory, customer orders, and shipment tracking.
+# 📦 𝗜𝗡𝗩𝗘𝗡𝗧𝗢𝗥𝗬 & 𝗦𝗛𝗜𝗣𝗣𝗜𝗡𝗚 𝗠𝗔𝗡𝗔𝗚𝗘𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠
+### ◈ 𝙸𝚂𝙼𝚂 𝙳𝚎𝚜𝚔𝚝𝚘𝚙 𝙴𝚍𝚒𝚝𝚒𝚘𝚗 ◈
 
-## ✨ Key Features
-* **Role-Based Access Control:** Separate dashboards and custom permissions for **Admin**, **Inventory Staff**, **Shipping Staff**, and **Customers**.
-* **Catalog & Stock Control:** Manage products, categories, suppliers, and low-stock alerts.
-* **Order & Shipping Tracking:** Approve customer orders and track delivery statuses (`Packed`, `Shipped`, `Out for Delivery`, `Delivered`).
-* **Local SQLite Database & Backups:** Fast, reliable offline data storage with built-in backup support.
-* **Modern Desktop UI:** Clean interface with Dark Mode support.
+*A comprehensive, offline-first desktop enterprise application engineered in **Python** as a B.Tech CSE mini-project at **Budge Budge Institute of Technology (BBIT)** to streamline product catalog organization, real-time stock control, customer order processing, and end-to-end shipment tracking.*
 
-## 🛠️ Tech Stack
-* **Backend:** Python 3.12
-* **Desktop GUI:** PySide6 + Qt WebEngine 
-* **Database:** SQLite
-* **Packaging:** PyInstaller (`ISMS_Desktop.exe`)
+<br>
 
-## 🚀 Quick Start
+`🐍 Python 3.12` &nbsp;•&nbsp; `🖥️ PySide6 + Qt WebEngine` &nbsp;•&nbsp; `🗄️ SQLite Offline DB` &nbsp;•&nbsp; `🪟 Windows Executable (.exe)`
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd Inventory-And-Shipping-Management
-   ```
-
-2. **Install dependencies & run:**
-   ```bash
-   pip install -r requirements.txt
-   python main.py
-   ```
+</div>
 
 ---
 
-### 👨‍💻 More Projects
-This was built as a college mini-project. For more advanced and full-scale projects, check out my GitHub profile:
-👉 **[https://github.com](https://github.com)**
+## 📋 𝙿𝚛𝚘𝚓𝚎𝚌𝚝 𝙾𝚟𝚎𝚛𝚟𝚒𝚎𝚠
+
+The **Inventory & Shipping Management System (ISMS Desktop)** is built to eliminate manual record-keeping errors and simplify supply chain workflows for small-to-medium retail and warehouse operations. Unlike web-dependent tools, ISMS runs natively on desktop environments with an embedded **SQLite** database, ensuring zero latency, high data privacy, and uninterrupted operation even without an active internet connection.
+
+---
+
+## ⚙️ 𝙺𝚎𝚢 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚜 & 𝙼𝚘𝚍𝚞𝚕𝚎𝚜
+
+* **🔐 Multi-Role Access Control (RBAC):**  
+  Provides dedicated login portals, tailored dashboards, and strict permission boundaries for four distinct user roles: **System Admin**, **Inventory Staff**, **Shipping Staff**, and **Customers**.
+
+* **📊 Intelligent Catalog & Stock Management:**  
+  Enables staff to add, update, search, and categorize products, manage vendor/supplier profiles, track batch quantities in real time, and receive automated low-stock alerts before items run out.
+
+* **🛒 End-to-End Order Processing:**  
+  Allows customers to browse available inventory, place orders seamlessly, and lets administrators review, verify stock availability, and approve or reject incoming orders with instant inventory deduction.
+
+* **🚚 Live Shipment & Logistics Tracking:**  
+  Dedicated shipping workflow enabling logistics staff to update package milestones step-by-step (`Order Approved` ➔ `Packed` ➔ `Shipped` ➔ `Out for Delivery` ➔ `Delivered`) for complete transparency.
+
+* **💾 Offline-First SQLite Engine & One-Click Backups:**  
+  Stores all transactional, user, and inventory records locally in a structured relational database with built-in export and database backup utilities to prevent data loss.
+
+* **🖥️ Modern Responsive Desktop UI:**  
+  Designed with **PySide6** and **Qt WebEngine** to deliver a smooth, desktop-native experience complete with clean navigation, structured data tables, and **Dark Mode** support.
+
+---
+
+## 🛠️ 𝚃𝚎𝚌𝚑𝚗𝚘𝚕𝚘𝚐𝚢 𝚂𝚝𝚊𝚌𝚔
+
+| Layer / Component | Technology Used | Purpose & Role |
+| :--- | :--- | :--- |
+| **Core Programming** | `Python 3.12` | Backend business logic, validation, and data handling |
+| **Desktop Interface** | `PySide6` & `Qt WebEngine` | Modern graphical user interface, tables, and interactive views |
+| **Database Engine** | `SQLite` | Lightweight, serverless, offline-first relational storage |
+| **App Packaging** | `PyInstaller` | Compiles source code into a standalone executable (`ISMS_Desktop.exe`) |
+| **Version Control** | `Git` & `GitHub` | Collaborative code management and repository hosting |
+| **IDE / Environment** | `Visual Studio Code` | Primary code editor and debugging environment |
+
+---
+
+## 🚀 𝙸𝚗𝚜𝚝𝚊𝚕𝚕𝚊𝚝𝚒𝚘𝚗 & 𝚀𝚞𝚒𝚌𝚔 𝚂𝚝𝚊𝚛𝚝
+
+Follow these steps to set up and run the project on your local machine:
+
+**1. Clone the repository**
+```bash
+git clone https://github.com
+cd Inventory-And-Shipping-Management
+```
+
+**2. Install the required Python dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+**3. Launch the desktop application**
+```bash
+python main.py
+```
+
+---
+
+## 👥 𝙿𝚛𝚘𝚓𝚎𝚌𝚝 𝚃𝚎𝚊𝚖
+
+Developed collaboratively by B.Tech Computer Science & Engineering students:
+
+| Priority | Roll Number | Team Member | Department |
+| :---: | :---: | :--- | :--- |
+| **01** | **LT-94** | **Ankan Halder** | B.Tech CSE |
+| **02** | **LT-95** | **Supriya Naskar** | B.Tech CSE |
+| **03** | **LT-93** | **MD Arsalan** | B.Tech CSE |
+
+---
+
+## 🏛️ 𝙸𝚗𝚜𝚝𝚒𝚝𝚞𝚝𝚒𝚘𝚗 & 𝙰𝚌𝚊𝚍𝚎𝚖𝚒𝚌 𝙶𝚞𝚒𝚍𝚊𝚗𝚌𝚎
+
+* **▸ Institution:** Budge Budge Institute of Technology (BBIT)
+* **▸ Department:** Department of Computer Science & Engineering
+* **▸ Project Guide:** Mrs. Sudipta Maity Sahu
