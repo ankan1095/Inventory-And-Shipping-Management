@@ -11,7 +11,7 @@ A lightweight, offline-first desktop application built in **Python** as a colleg
 
 ## 🛠️ Tech Stack
 * **Backend:** Python 3.12
-* **Desktop GUI:** PySide6 + Qt WebEngine (HTML/CSS/JS)
+* **Desktop GUI:** PySide6 + Qt WebEngine 
 * **Database:** SQLite
 * **Packaging:** PyInstaller (`ISMS_Desktop.exe`)
 
