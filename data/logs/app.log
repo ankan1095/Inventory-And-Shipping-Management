@@ -1,0 +1,7 @@
+2026-12-08 17:02:46,409 | INFO     | isms | Starting Inventory and Shipping Management System
+2026-12-08 17:02:46,533 | INFO     | isms.desktop | Loading local WebView UI from file:///C:/Users/Ankan/Desktop/Inventory_Shipping_Management_MD_Files/Inventory_Shipping_Management/app/webview/index.html
+2026-12-08 17:02:46,724 | INFO     | isms.desktop | Local WebView UI loaded successfully
+2026-12-08 17:44:52,076 | INFO     | isms | Starting Inventory and Shipping Management System
+2026-12-08 17:44:52,200 | INFO     | isms.seed | Initial database seed verified
+2026-12-08 17:44:52,201 | INFO     | isms.desktop | Loading local WebView UI from file:///C:/Users/Ankan/Desktop/Inventory_Shipping_Management_MD_Files/Inventory_Shipping_Management/app/webview/index.html
+2026-12-08 17:44:52,389 | INFO     | isms.desktop | Local WebView UI loaded successfully

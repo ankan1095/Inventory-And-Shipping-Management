@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory &amp; Shipping Management System</title>
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-orb orb-3"></div>
+    </div>
+
+    <div id="app-root"></div>
+
+    <div id="modal-backdrop" class="modal-backdrop" hidden>
+        <div id="modal-card" class="glass-panel-strong modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-header">
+                <h2 id="modal-title" class="modal-title">Dialog</h2>
+                <button type="button" class="btn btn-subtle btn-icon" data-modal-close aria-label="Close dialog">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div id="modal-body" class="modal-body"></div>
+            <div id="modal-footer" class="modal-footer"></div>
+        </div>
+    </div>
+
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <script src="assets/js/icons.js"></script>
+    <script src="assets/js/sample_data.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/screens_auth.js"></script>
+    <script src="assets/js/screens_inventory.js"></script>
+    <script src="assets/js/screens_orders.js"></script>
+    <script src="assets/js/screens_shipping.js"></script>
+    <script src="assets/js/screens_reports.js"></script>
+    <script src="assets/js/screens_admin.js"></script>
+    <script src="assets/js/screens_customer.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
