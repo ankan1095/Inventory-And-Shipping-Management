@@ -76,6 +76,18 @@ python main.py
 
 ---
 
+## 🔮 𝙵𝚞𝚝𝚞𝚛𝚎 𝙴𝚗𝚑𝚊𝚗𝚌𝚎𝚖𝚎𝚗𝚝𝚜
+
+Planned upgrades to scale **ISMS Desktop** for larger commercial operations:
+
+* **☁️ Hybrid Cloud Sync:** Optional cloud database synchronization (PostgreSQL / Firebase) to allow real-time data sharing across multiple warehouse branches while keeping offline mode intact.
+* **📷 Barcode & QR Code Integration:** Built-in camera and USB barcode scanner support for instant product lookup, rapid stock entry, and quick dispatch verification.
+* **🧾 Automated PDF Invoice & Label Generation:** One-click generation of GST-ready customer invoices and printable shipping labels with tracking barcodes.
+* **📈 Advanced Analytics & Forecasting:** Interactive visual charts for monthly revenue trends, top-selling products, and AI-assisted stock demand forecasting.
+* **📧 Automated Email & SMS Alerts:** Instant order confirmation and live delivery status notifications sent directly to customers.
+
+---
+
 ## 👥 𝙿𝚛𝚘𝚓𝚎𝚌𝚝 𝚃𝚎𝚊𝚖
 
 Developed collaboratively by B.Tech Computer Science & Engineering students:
